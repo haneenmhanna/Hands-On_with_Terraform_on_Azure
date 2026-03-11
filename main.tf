@@ -23,6 +23,7 @@ resource "azurerm_resource_group" "rg" {
   name     = "813-e844617c-hands-on-with-terraform-on-azure"
   location = "East US"
 }
+
 module "securestorage" {
   source               = "app.terraform.io/haneen98/securestorage/azurerm"
   version              = "1.0.0"
